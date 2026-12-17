@@ -1,4 +1,5 @@
 About
+
 An app that helps users overcome Brain Rot by replacing excessive social media use with positive habits
 
 How to use it
@@ -13,6 +14,9 @@ How to add a change
 
 Team
 Elaan – Project Leader
+
 Yara, Alhanouf – Developer
+
 Jouri – Designer
+
 Asdan – Researcher
