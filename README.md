@@ -1,5 +1,4 @@
-About
-
+About   
 An app that helps users overcome Brain Rot by replacing excessive social media use with positive habits
 
 How to use it
